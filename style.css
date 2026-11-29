@@ -44,3 +44,12 @@ body {
     background-color: #555;
     cursor: pointer;
 }
+
+.standardSelect {
+    background-color: #222;
+    color: white; 
+    border: 1px solid #555; 
+    padding: 8px; 
+    border-radius: 4px;
+    font-size: 15px;
+}
