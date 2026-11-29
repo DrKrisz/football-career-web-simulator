@@ -1,17 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>FC Career</title>
-    <link rel="stylesheet" href="./style.css">
-    <link rel="icon" href="./favicon.ico" type="image/x-icon">
-  </head>
-  <body>
-    <main>
-        <h1>Welcome to My Website</h1>  
-    </main>
-    <script src="index.js"></script>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fc Career</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body style="background-color: black; color: white; font-family: sans-serif;">
+  <h1>Fc Career</h1>
+  <div class="playerRegister" id="mainDiv">
+    <label for="userName">Player Name:</label>
+    <input 
+      class="playernameInput"
+      type="text" 
+      name="userName" 
+      id="userName" 
+      placeholder="Enter your name"
+    >
+    <button onclick="saveName()" class="standardButton">Start</button>
+  </div>
+
+  <script src="main.js"></script>
+</body>
 </html>

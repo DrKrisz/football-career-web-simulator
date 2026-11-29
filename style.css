@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;     
+    min-height: 100vh;       
+}
+.playerRegister {
+    display: flex;
+    flex-direction: column;
+    align-items: center;     
+    gap: 12px;               
+}
+
+.playernameInput {
+    background-color: #222;
+    color: white; 
+    border: 1px solid #555; 
+    width: 220px;            
+    padding: 10px; 
+    border-radius: 4px;
+    text-align: center;
+}
+
+.standardButton {
+    background-color: #222;
+    color: white; 
+    border: 1px solid #555; 
+    padding: 8px; 
+    border-radius: 4px;
+    width: 150px;
+    height: 50px;
+    font-size: 20px;
+    letter-spacing: 5px;
+}
+
+.standardButton:hover {
+    background-color: #555;
+    cursor: pointer;
+}
